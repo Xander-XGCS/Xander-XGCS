@@ -1,42 +1,14 @@
 {
   "metric": "daily planetary Ap (dimensionless)",
-  "interval_utc": "2025-12-21/2026-12-20",
+  "interval_utc": "2025-12-28/2026-12-27",
   "observation_count": 365,
   "provider": "CelesTrak CSSI observed space-weather data (GFZ-derived geomagnetic indices)",
   "source": "https://celestrak.org/SpaceData/SW-Last5Years.txt",
   "citation": "GFZ / Matzka et al. (2021), via CelesTrak observed daily planetary Ap",
-  "source_selected_values_sha256": "fab8ad8fcfd49ef0909b216252af64bcb98d8df96756261252f7cb1667b72459",
+  "source_selected_values_sha256": "21afc0fab5ae2768071a32c5ed1cfe79c84241194ec3872c9b32625d36918f11",
   "interpretation": "Auroral ring is a graphic intensity encoding of observed Ap, not an actual auroral footprint or live data.",
   "loop_seconds": 60,
   "observations": [
-    {
-      "date": "2025-12-21",
-      "Ap": 25
-    },
-    {
-      "date": "2025-12-22",
-      "Ap": 23
-    },
-    {
-      "date": "2025-12-23",
-      "Ap": 20
-    },
-    {
-      "date": "2025-12-24",
-      "Ap": 20
-    },
-    {
-      "date": "2025-12-25",
-      "Ap": 10
-    },
-    {
-      "date": "2025-12-26",
-      "Ap": 8
-    },
-    {
-      "date": "2025-12-27",
-      "Ap": 6
-    },
     {
       "date": "2025-12-28",
       "Ap": 7
@@ -1467,6 +1439,34 @@
     },
     {
       "date": "2026-12-20",
+      "Ap": 5
+    },
+    {
+      "date": "2026-12-21",
+      "Ap": 6
+    },
+    {
+      "date": "2026-12-22",
+      "Ap": 2
+    },
+    {
+      "date": "2026-12-23",
+      "Ap": 11
+    },
+    {
+      "date": "2026-12-24",
+      "Ap": 40
+    },
+    {
+      "date": "2026-12-25",
+      "Ap": 13
+    },
+    {
+      "date": "2026-12-26",
+      "Ap": 5
+    },
+    {
+      "date": "2026-12-27",
       "Ap": 5
     }
   ]
